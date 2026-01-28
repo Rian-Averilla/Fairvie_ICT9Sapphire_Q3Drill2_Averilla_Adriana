@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q3 Drill 2</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        .container{
+            width:500px ;
+            height:530px ;
+            margin: auto;
+            padding: 30px;
+            background-color: azure;
+            border: 1px solid black;
+        }
+
+        body{
+            background-image: url('https://i.pinimg.com/736x/fd/3a/4c/fd3a4c994c4d5227f54f0b4b71a81073.jpg');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-attachment: fixed;
+        }
+    </style>
+    
+</head>
+<body>
+
+    <div class="container bg-info">
+        <h1 class="text-center text-light fst-italic" id="head1"></h1>
+        <h1 text-light>Basic Calculator</h1>
+
+    <details class="ontoggle">
+        <summary>Instructions:</summary>
+        <p id="instruct" class="text-center"></p>
+</details>
+
+<form action="#">
+        <label for="num1">Enter first number:</label>
+        <br>
+        <input type="number" id="num1" class="form-control" placeholder="Number" required>
+
+        <label for="num2">Enter second number:</label>
+        <br>
+        <input type="number" id="num2" class="form-control" placeholder="Number" required>
+
+        <br>
+
+        <button type="submit" class="btn btn-info" onmouseover="calculate()">Calculate
+        </button>   
+
+    </form>
+<p id="display" class="text-center display-6"></p>
+    <script>
+        function calculate(){
+            var num1 = document.getElementById('num1').value;
+            var num2 = document.getElementById('num2').value;
+            var sum = Number(num1) + Number(num2);
+            var compare = Number(num1) >= Number(num2);
+            
+            //alert("The sum of 2 numbers is: " + sum + "\n" + "Is num1 greater than or equal to num2? " + compare); //concatenation
+            document.getElementById('display').innerHTML = "The sum of 2 numbers is: " + sum + "<br>" + "Is num1 greater than or equal to num2? " + compare;
+        }
+    
+    document.getElementById('instruct').innerHTML = "Enter any number to calculate";
+</script>
+
+    <br>
+   <!-- <button type="button" class="btn btn-primary" onclick="alert(num1);">Answer</button>
+
+    <br><br>
+
+    <button type="button" class="btn btn-info" onclick="document.write(num1);">Answer</button>
+
+    <br><br>-->
+    </script>
+        </div>
+</body>
+</html>
